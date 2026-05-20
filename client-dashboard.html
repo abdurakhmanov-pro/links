@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NeonCab | Client Dashboard</title>
+  <link rel="stylesheet" href="./css/styles.css" />
+</head>
+<body>
+  <div class="grid-overlay"></div>
+  <main class="container dashboard">
+    <section class="card">
+      <h2>Taxi buyurtma qilish</h2>
+      <form id="orderForm" class="stack">
+        <label>Pickup (A nuqta)<input id="pickup" required /></label>
+        <label>Dropoff (B nuqta)<input id="dropoff" required /></label>
+        <label>Masofa (km)<input id="distance" type="number" min="1" step="0.1" required /></label>
+        <div class="row">
+          <button class="btn btn-primary" type="button" id="calcBtn">Narxni hisoblash</button>
+          <button class="btn btn-neon" type="submit">Buyurtma berish</button>
+        </div>
+      </form>
+      <p id="priceOutput" class="status"></p>
+      <p id="orderStatus" class="status"></p>
+      <div id="skeleton" class="skeleton hidden"></div>
+    </section>
+  </main>
+  <script type="module" src="./js/client.js"></script>
+</body>
+</html>

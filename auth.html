@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NeonCab | Auth</title>
+  <link rel="stylesheet" href="./css/styles.css" />
+</head>
+<body>
+  <div class="grid-overlay"></div>
+  <main class="container auth-layout">
+    <section class="card auth-card">
+      <h2>Login / Sign Up</h2>
+      <p class="muted">Client yoki Driver sifatida tizimga kiring.</p>
+      <form id="authForm" class="stack">
+        <label>Email<input type="email" id="email" required /></label>
+        <label>Password<input type="password" id="password" minlength="6" required /></label>
+        <label>Role
+          <select id="role">
+            <option value="client">Client</option>
+            <option value="driver">Driver</option>
+          </select>
+        </label>
+        <div class="row">
+          <button type="button" id="signupBtn" class="btn btn-primary">Sign Up</button>
+          <button type="button" id="loginBtn" class="btn btn-neon">Login</button>
+        </div>
+      </form>
+      <p id="authMessage" class="status"></p>
+    </section>
+  </main>
+  <script type="module" src="./js/auth.js"></script>
+</body>
+</html>
