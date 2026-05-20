@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NeonCab | Driver Dashboard</title>
+  <link rel="stylesheet" href="./css/styles.css" />
+</head>
+<body>
+  <div class="grid-overlay"></div>
+  <main class="container dashboard">
+    <section class="card">
+      <h2>Driver panel</h2>
+      <div class="row">
+        <button id="goOnline" class="btn btn-primary">Faol holatga o'tish</button>
+        <button id="goOffline" class="btn btn-outline">Offline</button>
+      </div>
+      <h3>Yangi buyurtmalar</h3>
+      <div id="orders" class="stack"></div>
+      <p id="driverStatus" class="status"></p>
+    </section>
+  </main>
+  <script type="module" src="./js/driver.js"></script>
+</body>
+</html>
